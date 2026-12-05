@@ -1,4 +1,0 @@
-# WebSocket SDK
-
--   [C#](../../../_short/qwen-audio-live-csharp-sdk-8a1102e0ca7de642.md)
--   [Ruby](../../../_short/qwen-audio-live-ruby-sdk-7edb169c22ea1171.md)
