@@ -1,8 +1,0 @@
-{
-  "schema_version": 1,
-  "scenario_id": "d602d0cc-18a4-499a-afdc-c9ef2bfa08d8",
-  "name": "omarchy插件开发",
-  "description": "node化的Omarchy开发",
-  "icon": "cpu",
-  "sort_order": 999
-}
