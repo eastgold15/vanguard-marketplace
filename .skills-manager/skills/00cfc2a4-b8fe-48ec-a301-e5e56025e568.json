@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "00cfc2a4-b8fe-48ec-a301-e5e56025e568",
+  "path": "bailian-sandbox",
+  "path_key": "bailian-sandbox",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

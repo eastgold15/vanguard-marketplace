@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "525a66e0-2950-4673-acd5-324c834e15f4",
+  "path": "bailian-memory",
+  "path_key": "bailian-memory",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

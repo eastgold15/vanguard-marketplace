@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "71021dda-8037-4520-a48f-e572b435f0fc",
+  "path": "omarchy-make-app",
+  "path_key": "omarchy-make-app",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

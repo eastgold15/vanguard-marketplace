@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ae25f693-25cb-40b8-93ec-4762bbf5491e",
+  "path": "superwhisper",
+  "path_key": "superwhisper",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

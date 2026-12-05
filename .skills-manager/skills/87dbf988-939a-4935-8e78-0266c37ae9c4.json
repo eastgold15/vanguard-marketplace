@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "87dbf988-939a-4935-8e78-0266c37ae9c4",
+  "path": "bailian-web-search",
+  "path_key": "bailian-web-search",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

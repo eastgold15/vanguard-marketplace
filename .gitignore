@@ -39,3 +39,5 @@ report.[0-9]_.[0-9]_.[0-9]_.[0-9]_.json
 Thumbs.db
 *.tmp
 .skills-manager.lock
+__pycache__/
+*.pyc

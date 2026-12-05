@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "31e3f786-addb-473b-92ed-39dbda854911",
+  "path": "omarchy",
+  "path_key": "omarchy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

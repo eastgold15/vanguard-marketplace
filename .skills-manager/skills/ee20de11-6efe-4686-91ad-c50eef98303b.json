@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ee20de11-6efe-4686-91ad-c50eef98303b",
+  "path": "bailian-cli",
+  "path_key": "bailian-cli",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3bb68eeb-5c72-4f89-9246-a1cd142fa813",
+  "path": "omarchy-shell-tools",
+  "path_key": "omarchy-shell-tools",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

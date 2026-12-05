@@ -1,0 +1,115 @@
+{
+  "name": "Qwen-Audio-3.0-ASR",
+  "description": "多语种语音识别，覆盖短音频、长文件及实时流式转写，支持方言、热词与上下文增强。",
+  "items": [
+    {
+      "inferenceMetadata": {
+        "response_modality": [
+          "Text"
+        ],
+        "request_modality": [
+          "Audio"
+        ]
+      },
+      "description": "百聆2026年6月更新的大模型ASR版本，全面支持汉语传统七大方言体系（官话/吴/湘/赣/客/闽/粤），并适配 20+ 地区口音官话。针对中文古诗词的韵律、节奏与文言表达特点进行专项优化，提升对古诗词内容的识别准确率，适用于文化传承、教育讲解、有声读物等场景。优化标点预测与文本归一化能力，使输出文本更符合书面表达习惯，数字、日期、金额等信息自动转换为标准格式，增强内容的可读性与专业性。同时语种扩展至英语、日语、韩语、越南语、泰语、印尼语、马来语、菲律宾语、印地语、阿拉伯语、法语、德语、西班牙语、葡萄牙语、俄语、意大利语、荷兰语、瑞典语、丹麦语、芬兰语、挪威语、希腊语、波兰语、捷克语、匈牙利语、罗马尼亚、保加利亚语、克罗地亚语、斯洛伐克语等，共计30个语种。支持context上下文能力，可转写5分钟以内的音频。",
+      "features": [
+        "instant-hotwords",
+        "precompiled-hotwords"
+      ],
+      "provider": "qwen",
+      "model": "qwen-audio-3.0-asr-flash",
+      "prices": [
+        {
+          "priceUnit": "每秒",
+          "price": "0.00022",
+          "ntmItemCode": "sfm_inferenceFunAudio_public_cn",
+          "ntmAmountType": "duration",
+          "type": "content_duration",
+          "priceName": "音频时长"
+        }
+      ],
+      "qpmInfo": {
+        "model-default-actual": {
+          "count_limit_period": 1,
+          "count_limit": 10,
+          "type": "model-default"
+        }
+      },
+      "priceTimeBands": [],
+      "capabilities": [
+        "ASR"
+      ],
+      "modelAlias": "",
+      "versionTag": "MAJOR",
+      "latestOnlineAt": "2026-07-30T15:12:06.000+00:00",
+      "inferenceProvider": "aliyun-bailian",
+      "name": "Qwen-Audio-3.0-ASR-Flash",
+      "docUrl": "https://docs.bailian.console.aliyun.com/zh/model-studio/non-realtime-speech-recognition-user-guide",
+      "category": "Audio",
+      "samples": {
+        "dashscope": {
+          "default": {
+            "curl": "curl --location --request POST 'https://[workspace-id].cn-beijing.maas.aliyuncs.com/api/v1/services/aigc/multimodal-generation/generation' \\\n     --header \"Authorization: Bearer $DASHSCOPE_API_KEY\" \\\n     --header \"Content-Type: application/json\" \\\n     --header \"X-DashScope-SSE: disable\" \\\n     --data '{\n    \"model\": \"qwen-audio-3.0-asr-flash\",\n    \"input\": {\n        \"messages\": [\n            {\n                \"role\": \"user\",\n                \"content\": [\n                    {\n                        \"type\": \"input_audio\",\n                        \"input_audio\": {\n                            \"data\": \"{YOUR_AUDIO_URL}\"\n                        }\n                    }\n                ]\n            }\n        ]\n    },\n    \"parameters\": {\n        \"format\": \"wav\",\n        \"sample_rate\": \"16000\"\n    }\n}'",
+            "docUrl": "https://docs.bailian.console.aliyun.com/zh/model-studio/non-realtime-speech-recognition-user-guide"
+          }
+        }
+      }
+    },
+    {
+      "inferenceMetadata": {
+        "response_modality": [
+          "Text"
+        ],
+        "request_modality": [
+          "Audio"
+        ]
+      },
+      "description": "Qwen-Audio-3.0-ASR-Flash-Streaming是通义实验室专为低延迟、高并发实时交互场景打造的旗舰级语音识别模型。它不仅能实现“边说边出字”的极致流畅体验，并深度集成了 Context（上下文增强）能力，还针对垂直行业专业词汇进行了深度强化训练，是构建实时会议同传、智能客服坐席辅助、语音助手等应用的首选。",
+      "features": [
+        "instant-hotwords",
+        "precompiled-hotwords"
+      ],
+      "provider": "qwen",
+      "model": "qwen-audio-3.0-asr-flash-streaming",
+      "prices": [
+        {
+          "priceUnit": "每秒",
+          "price": "0.00033",
+          "ntmItemCode": "sfm_inferenceFunAudio_public_cn",
+          "timeBand": "standard",
+          "ntmAmountType": "duration",
+          "type": "content_duration",
+          "priceName": "音频时长"
+        }
+      ],
+      "qpmInfo": {
+        "model-default-actual": {
+          "count_limit_period": 1,
+          "count_limit": 20,
+          "type": "model-default"
+        }
+      },
+      "priceTimeBands": [
+        "standard"
+      ],
+      "capabilities": [
+        "Realtime-ASR"
+      ],
+      "modelAlias": "",
+      "versionTag": "MAJOR",
+      "latestOnlineAt": "2026-07-30T15:11:41.000+00:00",
+      "inferenceProvider": "aliyun-bailian",
+      "name": "Qwen-Audio-3.0-ASR-Flash-Streaming",
+      "docUrl": "https://docs.bailian.console.aliyun.com/zh/model-studio/real-time-speech-recognition-user-guide",
+      "category": "Audio",
+      "samples": {
+        "dashscope": {
+          "default": {
+            "python": "from http import HTTPStatus\nimport dashscope\nfrom dashscope.audio.asr import Recognition\nimport os\n\n\ndashscope.api_key = os.environ.get('DASHSCOPE_API_KEY')\ndashscope.base_websocket_api_url='wss://[workspace-id].cn-beijing.maas.aliyuncs.com/api-ws/v1/inference'\n\nrecognition = Recognition(model='qwen-audio-3.0-asr-flash-streaming',\n                          format='wav',\n                          sample_rate=16000,\n                          callback=None)\n# 请将 input.wav 替换为本地 WAV 音频文件路径。\nresult = recognition.call('input.wav')\nif result.status_code == HTTPStatus.OK:\n    print('Recognition result: ')\n    print(result.get_sentence())\nelse:\n    print('Error: ', result.message)\n    \nprint(\n    '[Metric] requestId: {}, first package delay ms: {}, last package delay ms: {}'\n    .format(\n        recognition.get_last_request_id(),\n        recognition.get_first_package_delay(),\n        recognition.get_last_package_delay(),\n    ))\n",
+            "docUrl": "https://docs.bailian.console.aliyun.com/zh/model-studio/qwen-audio-asr-streaming-client-events"
+          }
+        }
+      }
+    }
+  ]
+}

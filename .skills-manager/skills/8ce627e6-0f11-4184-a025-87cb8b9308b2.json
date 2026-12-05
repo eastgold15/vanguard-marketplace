@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8ce627e6-0f11-4184-a025-87cb8b9308b2",
+  "path": "bailian-gen",
+  "path_key": "bailian-gen",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fd8751ea-30fc-4c48-be35-d41098b36eaa",
+  "path": "bailian-docs-llm-wiki",
+  "path_key": "bailian-docs-llm-wiki",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

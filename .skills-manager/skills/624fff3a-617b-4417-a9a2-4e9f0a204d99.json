@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "624fff3a-617b-4417-a9a2-4e9f0a204d99",
+  "path": "claude-rules",
+  "path_key": "claude-rules",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

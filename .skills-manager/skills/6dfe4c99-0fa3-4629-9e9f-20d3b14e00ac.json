@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6dfe4c99-0fa3-4629-9e9f-20d3b14e00ac",
+  "path": "bailian-model-recommend",
+  "path_key": "bailian-model-recommend",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

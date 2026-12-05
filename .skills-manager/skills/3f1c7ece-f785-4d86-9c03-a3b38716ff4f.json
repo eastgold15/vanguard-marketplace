@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3f1c7ece-f785-4d86-9c03-a3b38716ff4f",
+  "path": "omarchy-diagnose-crash",
+  "path_key": "omarchy-diagnose-crash",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
